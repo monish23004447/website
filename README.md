@@ -1,8 +1,7 @@
 # Ex.05 Restaurant Website
-NAME : NIRUDHI A
-
-REG NO : 212224223003
-# Date:04/12/26
+NAME : MONISHKUMAR V
+REG NO : 212223040116
+# Date:06/12/26
 # AIM:
 To develop a static Restaurant website to display the food items and services provided by them.
 
